@@ -10,6 +10,8 @@
 
 `local_settings.py`는 로드 순서가 `settings.py`가 나중에 있어서, 변수가 **오버로딩 되는 것에 주의**해야 한다.
 
+이름 앞에 `*이름`으로 표시된 변수는 **필수항목**이다.
+
 ### DEBUG
 
 다음과 같이 사용된다.
@@ -27,6 +29,13 @@ Django에서 어떤 app을 사용하려할 때, Django core가 알 수 있도록
 
 ### DATABASES
 
+### *STATIC_ROOT
+
+사이트의 `static` 파일들이 저장될 디렉토리를 지정한다.
+
+`python manage.py collectstatics`를 할 때, 이 변수를 확인한다.
+
+
 ### ADMINS
 
 여러 개의 `('<user name>', '<user email>')`를 가진 tuple로 구성된다.
@@ -37,9 +46,9 @@ Django에서 어떤 app을 사용하려할 때, Django core가 알 수 있도록
 
 ### PROBLEM_DATA_ROOT
 
-`PROBLEM_DATA_ROOT`는 문제의 채점 데이터를 저장할 디렉토리를 설정한다.
+`PROBLEM_DATA_ROOT`는 문제의 채점 데이터를 저장할 디렉토리를 지정한다.
 
-실제로 채점을 하는 [judge](https://github.com/alps-jbnu/litmus-judge)에서도 같은 디렉토리를 [설정](https://github.com/DMOJ/docs/blob/master/sample_files/judge_conf.yml#L8-L9)해야한다.
+실제로 채점을 하는 [judge](https://github.com/alps-jbnu/litmus-judge)에서도 같은 디렉토리를 [지정](https://github.com/DMOJ/docs/blob/master/sample_files/judge_conf.yml#L8-L9)해야한다.
 
 # 주소 표현
 
