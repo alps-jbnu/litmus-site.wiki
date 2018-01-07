@@ -1,5 +1,7 @@
 # Fork한 Repository 업데이트
 
+원본 repository를 remote repository로 추가한다.
+
 > 1. $ git remote add upstream https://github.com/alps-jbnu/litmus-site.git
 
 upstream repository가 제대로 되었는지 확인한다.
