@@ -13,3 +13,4 @@
   * GitHub
     * [Rules](https://github.com/alps-jbnu/litmus-site/wiki/Github-%EC%82%AC%EC%9A%A9-Rules)
   * [도움이 되는 사이트](https://github.com/alps-jbnu/litmus-site/wiki/%EC%B0%B8%EA%B3%A0%ED%95%A0%EB%A7%8C%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8)
+  * [건의사항](https://github.com/alps-jbnu/litmus-site/wiki/%EA%B1%B4%EC%9D%98-%EC%82%AC%ED%95%AD)
