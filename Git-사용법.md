@@ -1,4 +1,4 @@
-## Fork한 Repository 업데이트
+# Fork한 Repository 업데이트
 
 원본 repository를 remote repository로 추가한다.
 
@@ -49,3 +49,7 @@ Fast-forward
 ```
 $ git push origin master
 ```
+
+# Pull Request를 checkout
+
+[github 코드 리뷰를 위해 pull request를 checkout 하는 방법](https://www.slipp.net/questions/554)
