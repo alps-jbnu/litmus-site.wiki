@@ -1,3 +1,7 @@
+# 협업을 위한 Git 튜토리얼
+
+[초심자를 위한 Github 협업 튜토리얼 (with 토끼와 거북이)](https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial)
+
 # Fork한 Repository 업데이트
 
 원본 repository를 remote repository로 추가한다.
